@@ -11,6 +11,8 @@ Junior Data Analyst & DBA candidate based in Madrid, Spain. Background in insura
 ### 2. Academic Performance Analytics & Time Intelligence (Power BI & DAX)
 - **File:** `HW12MZ-3.pbix` (uploaded in this repository)
 - **Focus:** Star-schema data modeling and 5-page report with YTD, YTD_Manual, MoM%, and P25/P75 percentiles.
+![Academic Performance Overview](Academic-Performance-Overview.png)
+![Analytics Time Intelligence](Analytics-Time-Intelligence.png)
 
 ## Tech Stack
 - **Databases & SQL:** SQL, PostgreSQL, MySQL, SQLite, Google BigQuery
